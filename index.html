@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taller mecánico — Diagnóstico y reparación automotriz</title>
-<meta name="description" content="Taller mecánico automotriz: diagnóstico por escáner, frenos, suspensión, motor, sistema eléctrico, GNV y mantenimiento. Explora el auto en 3D y agenda por WhatsApp.">
-<meta name="theme-color" content="#0B2026">
-<!-- Ícono de la pestaña: llave mecánica sobre placa amarilla -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23F2B705'/%3E%3Cg transform='translate(7.5 7.5) scale(1.04)'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z' fill='none' stroke='%230B2026' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
+<title>Taller Automotriz Canasa — Especialista en gasolina e inyectores | Oruro</title>
+<meta name="description" content="Taller Automotriz Canasa en Oruro: especialista en gasolina e inyectores. Limpieza por ultrasonido, prueba de inyectores, carburadores, bomba de gasolina y diagnóstico del sistema de combustible. Agenda por WhatsApp."><meta name="keywords" content="taller automotriz Oruro, Canasa, limpieza de inyectores Oruro, especialista gasolina Oruro, carburadores, bomba de gasolina, diagnóstico automotriz"><meta property="og:title" content="Taller Automotriz Canasa — Especialista en gasolina e inyectores | Oruro"><meta property="og:description" content="Limpieza y prueba de inyectores por ultrasonido, carburadores, bomba de gasolina y diagnóstico del sistema de combustible en Oruro, Bolivia."><meta property="og:type" content="website"><meta property="og:locale" content="es_BO">
+<meta name="theme-color" content="#0A0A0A">
+<!-- Ícono de la pestaña: llave mecánica sobre placa dorada -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23D4AF37'/%3E%3Cg transform='translate(7.5 7.5) scale(1.04)'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z' fill='none' stroke='%230A0A0A' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 
 <!--
   Librerías (código abierto, mantenidas y muy usadas):
@@ -38,21 +38,22 @@
    El número de WhatsApp está en la constante WHATSAPP.
    ============================================================ */
 :root{
-  --noche:#0B2026;         /* fondo del estudio 3D */
-  --petroleo:#0F2A30;
-  --petroleo-2:#143840;
-  --petroleo-3:#24515B;
-  --cian:#8FD3E0;          /* trazos de rayos X */
-  --concreto:#E3E6E4;
-  --concreto-2:#F1F3F2;
-  --linea:#C5CDCC;
-  --grafito:#172124;
-  --acero:#55676C;
-  --niebla:#B5C9CD;
-  --amarillo:#F2B705;
-  --amarillo-2:#FFC928;
-  --rojo:#D2452F;
+  --noche:#0A0A0A;         /* fondo del estudio 3D — negro profundo */
+  --petroleo:#111111;      /* fondo principal oscuro */
+  --petroleo-2:#1A1A1A;    /* tarjetas y paneles */
+  --petroleo-3:#2A2A2A;    /* bordes */
+  --cian:#B8902E;          /* trazos de rayos X — oro mate */
+  --concreto:#0D0D0D;      /* antes era claro, ahora oscuro */
+  --concreto-2:#161616;    /* antes era claro, ahora oscuro */
+  --linea:#2A2A2A;         /* bordes oscuros */
+  --grafito:#ECECEC;       /* antes oscuro, ahora texto claro principal */
+  --acero:#888888;         /* texto secundario */
+  --niebla:#999999;        /* texto claro sobre oscuro */
+  --amarillo:#D4AF37;      /* dorado premium */
+  --amarillo-2:#E5C158;
+  --rojo:#C9352B;
   --f:"Archivo",system-ui,sans-serif;
+  --serif:"Playfair Display",Georgia,serif;
   --max:1240px;
   --head:76px;
 }
@@ -62,44 +63,44 @@ html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 section[id]{scroll-margin-top:var(--head)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-body{font-family:var(--f);font-size:1.0625rem;line-height:1.6;color:var(--grafito);background:var(--concreto);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--f);font-size:1.0625rem;line-height:1.6;color:var(--grafito);background:var(--noche);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg,canvas{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--amarillo);outline-offset:3px;border-radius:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
 
-/* tipografía: Archivo ancha para títulos, normal para texto */
-h1,h2,h3,h4,.ancha{font-family:var(--f);font-stretch:125%;letter-spacing:-.02em;line-height:1}
-h1{font-size:clamp(2.3rem,4.2vw,4rem);font-weight:800;letter-spacing:-.035em;line-height:.98}
-h2{font-size:clamp(2.1rem,3.8vw,3.3rem);font-weight:800;letter-spacing:-.03em;text-wrap:balance}
-h3{font-size:1.28rem;font-weight:700;font-stretch:115%;line-height:1.15}
-h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height:1.3}
-.lead{font-size:1.18rem;line-height:1.55;color:var(--acero);max-width:52ch}
+/* tipografía: Playfair Display serif para títulos editoriales, Archivo para texto */
+h1,h2,h3,.ancha{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.05}
+h1{font-size:clamp(2.4rem,4.5vw,4.2rem);font-weight:800;letter-spacing:-.02em;line-height:1.02;font-style:italic}
+h2{font-size:clamp(2.2rem,4vw,3.5rem);font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:1.35rem;font-weight:600;line-height:1.2}
+h4{font-family:var(--f);font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height:1.3}
+.lead{font-size:1.18rem;line-height:1.55;color:var(--acero);max-width:52ch;font-family:var(--f)}
 .oscuro{background:var(--petroleo);color:#fff}
 .oscuro .lead{color:var(--niebla)}
 [data-lucide]{width:22px;height:22px;stroke-width:1.75;flex:none}
 
 /* botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;padding:.95em 1.5em;border-radius:6px;transition:background .15s,box-shadow .15s,transform .15s;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;padding:.95em 1.5em;border-radius:4px;transition:background .2s,box-shadow .2s,transform .15s,letter-spacing .2s;white-space:nowrap;letter-spacing:.01em}
 .btn svg{width:1.2em;height:1.2em;flex:none}
-.btn-primary{background:var(--amarillo);color:var(--noche);box-shadow:0 10px 26px -12px rgba(242,183,5,.8)}
-.btn-primary:hover{background:var(--amarillo-2)}
+.btn-primary{background:var(--amarillo);color:var(--noche);box-shadow:0 10px 26px -12px rgba(212,175,55,.8),inset 0 1px 0 rgba(255,255,255,.2)}
+.btn-primary:hover{background:var(--amarillo-2);box-shadow:0 14px 32px -10px rgba(212,175,55,.9),inset 0 1px 0 rgba(255,255,255,.3);letter-spacing:.03em}
 .btn-primary:active{transform:translateY(1px)}
-.btn-ghost{background:rgba(255,255,255,.02);color:#fff;box-shadow:inset 0 0 0 1.5px var(--petroleo-3)}
-.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.btn-ghost{background:rgba(255,255,255,.02);color:#fff;box-shadow:inset 0 0 0 1.5px var(--petroleo-3);transition:box-shadow .2s,letter-spacing .2s}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--amarillo);color:var(--amarillo)}
 .link{background:none;border:0;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:var(--acero)}
 .link:hover{color:var(--grafito)}
 
 /* ---------- logo ---------- */
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand svg{width:40px;height:40px;flex:none}
-.brand b{font-stretch:125%;font-size:1.35rem;font-weight:800;letter-spacing:-.03em;line-height:1;display:block}
+.brand b{font-family:var(--serif);font-style:italic;font-size:1.4rem;font-weight:700;letter-spacing:-.01em;line-height:1;display:block}
 .brand small{display:block;font-size:.78rem;color:#9DB3B8;line-height:1.3;margin-top:2px;letter-spacing:.01em}
 
 /* ---------- cabecera ---------- */
 .top{position:fixed;top:0;left:0;right:0;z-index:50;color:#fff;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
-.top.solida{background:rgba(11,32,38,.9);backdrop-filter:blur(12px);border-color:rgba(36,81,91,.7)}
+.top.solida{background:rgba(10,10,10,.92);backdrop-filter:blur(14px);border-color:rgba(212,175,55,.15)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--head);gap:24px}
 .nav{display:flex;gap:32px;list-style:none}
 .nav a{text-decoration:none;font-weight:500;color:#CFDCDE;font-size:.97rem;position:relative}
@@ -111,16 +112,20 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .menu-btn svg{width:28px;height:28px}
 
 /* ---------- portada ---------- */
-.hero{background:var(--noche);color:#fff;position:relative}
+.hero{background:var(--noche);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 70% 0%,rgba(212,175,55,.08),transparent 60%);pointer-events:none;z-index:0}
+.hero > *{position:relative;z-index:1}
 .hero-txt{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:end;padding-top:calc(var(--head) + 52px);padding-bottom:36px}
+.hero-txt h1{position:relative}
+.hero-txt h1::before{content:"";position:absolute;left:0;top:-20px;width:48px;height:2px;background:var(--amarillo)}
 .hero-txt h1 .l{display:block;text-wrap:balance}
-.hero-txt h1 .l2{color:#8FAAB0}
+.hero-txt h1 .l2{color:var(--amarillo);font-style:italic;opacity:.85}
 .hero-side .lead{color:var(--niebla)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
 /* estudio 3D */
 .explorar{position:relative}
-.stage{position:relative;height:min(calc(100vh - var(--head)),880px);min-height:600px;background:var(--noche);overflow:hidden;border-top:1px solid rgba(36,81,91,.5);border-bottom:1px solid rgba(36,81,91,.5)}
+.stage{position:relative;height:min(calc(100vh - var(--head)),880px);min-height:600px;background:var(--noche);overflow:hidden;border-top:1px solid rgba(42,42,42,.5);border-bottom:1px solid rgba(42,42,42,.5)}
 .stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;outline:none;cursor:grab}
 .stage canvas:active{cursor:grabbing}
 .loader{position:absolute;inset:0;display:grid;place-content:center;gap:14px;text-align:center;color:var(--niebla);font-size:.95rem;z-index:2}
@@ -130,11 +135,11 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .sin3d .loader{padding:0 24px}
 
 .pins{position:absolute;inset:0;pointer-events:none;z-index:3}
-.pin{position:absolute;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:1.5px solid var(--amarillo);background:rgba(242,183,5,.16);cursor:pointer;pointer-events:auto;display:grid;place-items:center;transition:opacity .25s,background .2s,border-color .2s;backdrop-filter:blur(2px)}
+.pin{position:absolute;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:1.5px solid var(--amarillo);background:rgba(212,175,55,.16);cursor:pointer;pointer-events:auto;display:grid;place-items:center;transition:opacity .25s,background .2s,border-color .2s;backdrop-filter:blur(2px)}
 .pin::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amarillo);transition:transform .2s}
 .pin::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;border:1.5px solid var(--amarillo);animation:onda 2.6s ease-out infinite;opacity:0}
 @keyframes onda{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(2);opacity:0}}
-.pin span{position:absolute;left:38px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:.86rem;font-weight:600;color:#fff;background:rgba(11,32,38,.88);border:1px solid var(--petroleo-3);padding:3px 10px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none}
+.pin span{position:absolute;left:38px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:.86rem;font-weight:600;color:#fff;background:rgba(10,10,10,.88);border:1px solid var(--petroleo-3);padding:3px 10px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none}
 .pin:hover span,.pin:focus-visible span,.pin.on span{opacity:1}
 .pin:hover::before{transform:scale(1.3)}
 .pin.on{background:var(--amarillo)}
@@ -146,7 +151,7 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .pins.hay .pin::after{animation:none}
 .pin.fuera{opacity:0!important;pointer-events:none}
 
-.controles{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;border-radius:10px;background:rgba(11,32,38,.78);border:1px solid var(--petroleo-3);backdrop-filter:blur(10px);z-index:4}
+.controles{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;border-radius:10px;background:rgba(10,10,10,.78);border:1px solid var(--petroleo-3);backdrop-filter:blur(10px);z-index:4}
 .controles button{display:flex;align-items:center;gap:8px;background:transparent;border:0;border-radius:6px;padding:.6em 1em;font-size:.92rem;font-weight:600;color:#DCE7E9;cursor:pointer;transition:background .15s,color .15s}
 .controles button:hover{background:rgba(255,255,255,.06)}
 .controles button[aria-pressed="true"]{background:var(--amarillo);color:var(--noche)}
@@ -159,7 +164,7 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 /* paneles sobre el estudio */
 .paneles{position:absolute;top:0;left:0;right:0;height:min(calc(100vh - var(--head)),880px);min-height:600px;pointer-events:none;z-index:5}
 .paneles .panel{pointer-events:auto}
-.lista{position:absolute;left:32px;top:28px;width:250px;background:rgba(11,32,38,.78);border:1px solid var(--petroleo-3);border-radius:10px;backdrop-filter:blur(12px);color:#fff;overflow:hidden}
+.lista{position:absolute;left:32px;top:28px;width:250px;background:rgba(10,10,10,.78);border:1px solid var(--petroleo-3);border-radius:10px;backdrop-filter:blur(12px);color:#fff;overflow:hidden}
 .tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--petroleo-3)}
 .tabs button{background:none;border:0;padding:12px 0;font-weight:600;font-size:.93rem;color:#9DB3B8;cursor:pointer;position:relative}
 .tabs button[aria-selected="true"]{color:#fff}
@@ -169,32 +174,32 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .pieza{width:100%;display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:6px;padding:9px 10px;font-size:.95rem;font-weight:500;color:#DCE7E9;cursor:pointer;text-align:left;transition:background .15s}
 .pieza:hover{background:rgba(255,255,255,.06)}
 .pieza i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--amarillo);flex:none}
-.pieza[aria-pressed="true"]{background:rgba(242,183,5,.14);color:#fff}
+.pieza[aria-pressed="true"]{background:rgba(212,175,55,.14);color:#fff}
 .pieza[aria-pressed="true"] i{background:var(--amarillo)}
 .sintomas{display:flex;flex-direction:column;gap:2px}
 .sintoma{text-align:left;background:none;border:0;border-radius:6px;padding:9px 10px;font-size:.95rem;font-weight:500;color:#DCE7E9;cursor:pointer;transition:background .15s}
 .sintoma:hover{background:rgba(255,255,255,.06)}
-.sintoma[aria-pressed="true"]{background:rgba(242,183,5,.14);color:#fff;box-shadow:inset 3px 0 0 var(--amarillo)}
+.sintoma[aria-pressed="true"]{background:rgba(212,175,55,.14);color:#fff;box-shadow:inset 3px 0 0 var(--amarillo)}
 
 .info{position:absolute;right:32px;top:28px;width:330px;background:var(--concreto-2);color:var(--grafito);border-radius:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);overflow:hidden}
 .info-in{padding:22px 24px 24px}
-.info h3{font-size:1.5rem;margin-bottom:8px}
+.info h3{font-family:var(--serif);font-size:1.5rem;margin-bottom:8px;font-weight:600}
 .info p{color:var(--acero);font-size:.98rem;line-height:1.5}
 .info h4{margin:18px 0 8px}
 .info-tips{list-style:none;display:grid;gap:12px;margin-top:16px}
 .info-tips li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--grafito);line-height:1.4}
-.info-tips [data-lucide],.info-tips svg{color:var(--petroleo-3);width:20px;height:20px;margin-top:1px}
+.info-tips [data-lucide],.info-tips svg{color:var(--amarillo);width:20px;height:20px;margin-top:1px}
 .causas{list-style:none;display:grid;gap:6px}
 .causas li{display:flex;gap:10px;align-items:baseline;font-size:.97rem;line-height:1.4}
 .causas li::before{content:"";width:7px;height:7px;flex:none;background:var(--amarillo);border-radius:1px;transform:translateY(-2px)}
 .urg{display:flex;align-items:center;gap:10px;margin:2px 0 12px;font-size:.88rem;font-weight:700}
 .medidor{display:flex;gap:3px}
-.medidor i{width:20px;height:7px;border-radius:2px;background:#CBD2D2}
+.medidor i{width:20px;height:7px;border-radius:2px;background:var(--petroleo-3)}
 .r1 .medidor i:nth-child(1){background:#3E9B6A}
 .r2 .medidor i:nth-child(-n+2){background:var(--amarillo)}
 .r3 .medidor i{background:var(--rojo)}
 .r3 .urg{color:var(--rojo)}
-.consejo{margin-top:14px;background:#fff;border-left:3px solid var(--petroleo);padding:10px 12px;font-size:.93rem!important;color:var(--grafito)!important}
+.consejo{margin-top:14px;background:var(--petroleo-2);border-left:3px solid var(--amarillo);padding:10px 12px;font-size:.93rem!important;color:var(--niebla)!important}
 .info-acc{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;flex-wrap:wrap}
 .info-acc .btn{padding:.8em 1.2em;font-size:.95rem}
 .info small{display:block;margin-top:12px;color:var(--acero);font-size:.8rem;line-height:1.35}
@@ -202,27 +207,34 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 @keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* barra de datos bajo el estudio */
-.datos-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:0;padding-bottom:0}
-.datos-bar > div{display:flex;gap:14px;align-items:flex-start;padding:28px 24px;border-right:1px solid rgba(36,81,91,.6);color:var(--niebla);font-size:.93rem;line-height:1.4}
+.datos-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:0;padding-bottom:0;background:var(--petroleo);border-top:1px solid rgba(212,175,55,.12)}
+.datos-bar > div{display:flex;gap:14px;align-items:flex-start;padding:32px 24px;border-right:1px solid rgba(42,42,42,.6);color:var(--niebla);font-size:.93rem;line-height:1.4;transition:background .2s}
+.datos-bar > div:hover{background:rgba(212,175,55,.04)}
 .datos-bar > div:first-child{padding-left:0}
-.datos-bar > div:last-child{border-right:0}
-.datos-bar [data-lucide]{color:var(--amarillo);margin-top:1px}
-.datos-bar strong{display:block;color:#fff;font-weight:600;font-size:1rem;margin-bottom:2px}
+.datos-bar > div:last-child{border-right:0;padding-right:0}
+.datos-bar [data-lucide]{color:var(--amarillo);margin-top:1px;transition:transform .2s}
+.datos-bar > div:hover [data-lucide]{transform:scale(1.15)}
+.datos-bar strong{display:block;color:#fff;font-weight:600;font-size:1rem;margin-bottom:2px;letter-spacing:.01em}
 
 /* ---------- secciones ---------- */
-.sec{padding:120px 0}
-.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
+.sec{padding:130px 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:64px;position:relative;padding-bottom:28px}
+.sec-head::after{content:"";position:absolute;left:0;bottom:0;width:60px;height:1px;background:var(--amarillo)}
 .sec-head .lead{justify-self:end}
 
 /* servicios: hoja técnica en cuadrícula */
-.servicios{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--grafito);border-left:1px solid var(--linea)}
-.serv{display:flex;flex-direction:column;gap:12px;padding:28px 26px 26px;border-right:1px solid var(--linea);border-bottom:1px solid var(--linea);background:var(--concreto);transition:background .2s}
-.serv:hover{background:var(--concreto-2)}
-.serv .ico{width:48px;height:48px;border-radius:8px;background:var(--petroleo);color:var(--amarillo);display:grid;place-items:center;margin-bottom:6px}
+.servicios{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--amarillo);border-left:1px solid var(--linea)}
+.serv{display:flex;flex-direction:column;gap:12px;padding:32px 28px 28px;border-right:1px solid var(--linea);border-bottom:1px solid var(--linea);background:var(--concreto);transition:background .25s,transform .25s;position:relative}
+.serv::before{content:"";position:absolute;left:0;top:0;width:0;height:2px;background:var(--amarillo);transition:width .3s ease}
+.serv:hover{background:var(--concreto-2);transform:translateY(-2px)}
+.serv:hover::before{width:100%}
+.serv .ico{width:48px;height:48px;border-radius:6px;background:var(--petroleo);color:var(--amarillo);display:grid;place-items:center;margin-bottom:6px;transition:transform .25s}
+.serv:hover .ico{transform:scale(1.08)}
 .serv .ico svg{width:24px;height:24px;stroke-width:1.75}
+.serv h3{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin-bottom:2px}
 .serv p{color:var(--acero);font-size:.97rem;line-height:1.5;flex:1}
 .serv ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.serv ul li{font-size:.8rem;font-weight:600;background:var(--concreto-2);border:1px solid var(--linea);padding:.15em .6em;border-radius:4px}
+.serv ul li{font-size:.78rem;font-weight:600;background:var(--concreto-2);border:1px solid var(--linea);padding:.2em .7em;border-radius:3px;letter-spacing:.02em}
 .ver3d{display:inline-flex;align-items:center;gap:8px;margin-top:4px;background:none;border:0;padding:0;font-weight:600;font-size:.92rem;color:var(--petroleo-3);cursor:pointer;text-align:left}
 .ver3d [data-lucide]{width:18px;height:18px}
 .ver3d:hover{color:var(--grafito);text-decoration:underline;text-underline-offset:3px}
@@ -237,14 +249,14 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .pasos::before{background:repeating-linear-gradient(90deg,#9AA7AA 0 6px,transparent 6px 12px)}
 .pasos-fill{background:var(--amarillo);height:4px;top:calc(1.7rem - 1px);transform-origin:left}
 .paso{position:relative;padding-right:28px}
-.paso-num{display:inline-block;font-stretch:125%;font-size:3.3rem;font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--petroleo);background:var(--concreto-2);padding-right:14px;position:relative;margin-bottom:20px}
-.paso h3{margin-bottom:8px}
+.paso-num{display:inline-block;font-family:var(--serif);font-style:italic;font-size:3.5rem;font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--amarillo);background:var(--concreto-2);padding-right:14px;position:relative;margin-bottom:20px}
+.paso h3{font-family:var(--serif);font-size:1.35rem;font-weight:600;margin-bottom:8px}
 .paso p{color:var(--acero);font-size:.97rem;line-height:1.5}
 .garantia{margin-top:80px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--petroleo);color:#fff;padding:32px 36px;border-radius:10px;position:relative;overflow:hidden}
-.garantia::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;border:32px solid rgba(242,183,5,.07)}
-.garantia .ico{width:64px;height:64px;border-radius:10px;background:rgba(242,183,5,.12);color:var(--amarillo);display:grid;place-items:center}
+.garantia::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;border:32px solid rgba(212,175,55,.07)}
+.garantia .ico{width:64px;height:64px;border-radius:10px;background:rgba(212,175,55,.12);color:var(--amarillo);display:grid;place-items:center}
 .garantia .ico svg{width:32px;height:32px}
-.garantia h3{font-size:1.7rem;margin-bottom:6px}
+.garantia h3{font-family:var(--serif);font-size:1.8rem;font-weight:600;margin-bottom:6px}
 .garantia p{color:var(--niebla)}
 
 /* taller */
@@ -254,7 +266,7 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .foto img,.mini img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .foto:hover img,.mini:hover img{transform:scale(1.04)}
 .foto button:focus-visible,.mini:focus-visible{outline:3px solid var(--amarillo);outline-offset:-3px}
-.foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(11,32,38,.88));font-size:.93rem;font-weight:600;color:#fff;pointer-events:none}
+.foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(10,10,10,.88));font-size:.93rem;font-weight:600;color:#fff;pointer-events:none}
 .g1{grid-column:span 8;grid-row:span 3}
 .g2{grid-column:span 4;grid-row:span 3}
 .g3,.g4,.g5{grid-column:span 4;grid-row:span 2}
@@ -262,16 +274,19 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .g7,.g8{grid-column:span 3;grid-row:span 2}
 
 /* video de inyectores */
-.inyectores{background:var(--noche);color:#fff}
-.iny-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
+.inyectores{background:var(--noche);color:#fff;position:relative;overflow:hidden}
+.inyectores::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:120px;height:1px;background:linear-gradient(90deg,transparent,var(--amarillo),transparent)}
+.iny-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center;position:relative}
 .iny-video{position:relative}
-.iny-video video{display:block;width:100%;aspect-ratio:848/478;object-fit:cover;border-radius:10px;background:#000;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:1px solid var(--petroleo-3)}
-.iny-video::before{content:"";position:absolute;left:-14px;top:-14px;width:72px;height:72px;border-left:3px solid var(--amarillo);border-top:3px solid var(--amarillo);border-radius:4px 0 0 0;pointer-events:none}
+.iny-video video{display:block;width:100%;aspect-ratio:848/478;object-fit:cover;border-radius:8px;background:#000;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(212,175,55,.15);border:1px solid rgba(42,42,42,.8)}
+.iny-video::before{content:"";position:absolute;left:-14px;top:-14px;width:72px;height:72px;border-left:2px solid var(--amarillo);border-top:2px solid var(--amarillo);border-radius:4px 0 0 0;pointer-events:none}
+.iny-video::after{content:"";position:absolute;right:-14px;bottom:-14px;width:72px;height:72px;border-right:2px solid var(--amarillo);border-bottom:2px solid var(--amarillo);border-radius:0 0 4px 0;pointer-events:none}
+.inyectores h2{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.2rem);font-weight:700}
 .inyectores .lead{color:var(--niebla);margin-top:18px}
 .iny-lista{list-style:none;display:grid;gap:18px;margin:30px 0 34px}
 .iny-lista li{display:flex;gap:14px;align-items:flex-start;color:var(--niebla);font-size:.98rem;line-height:1.45}
 .iny-lista [data-lucide],.iny-lista svg{color:var(--amarillo);margin-top:2px}
-.iny-lista strong{display:block;color:#fff;font-weight:600}
+.iny-lista strong{display:block;color:#fff;font-weight:600;font-family:var(--f)}
 
 /* más fotos */
 .mas-fotos{background:var(--concreto-2)}
@@ -279,35 +294,35 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .mini{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--linea)}
 .mini.oculta{display:none}
 .mas-acc{display:flex;justify-content:center;margin-top:36px}
-.btn-sec{background:transparent;color:var(--grafito);box-shadow:inset 0 0 0 1.5px var(--grafito)}
-.btn-sec:hover{background:var(--grafito);color:#fff}
+.btn-sec{background:transparent;color:var(--grafito);box-shadow:inset 0 0 0 1.5px var(--petroleo-3)}
+.btn-sec:hover{background:var(--petroleo-3);color:#fff}
 
 /* visor de fotos */
 .visor{border:0;padding:0;margin:0;background:transparent;width:100vw;height:100vh;max-width:100vw;max-height:100vh;color:#fff;overflow:hidden}
-.visor::backdrop{background:rgba(6,18,22,.94)}
+.visor::backdrop{background:rgba(6,6,6,.94)}
 .visor figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:64px 80px}
 .visor img{max-width:min(100%,1400px);max-height:calc(100vh - 150px);object-fit:contain;border-radius:6px}
 .visor figcaption{color:var(--niebla);font-size:.95rem;text-align:center}
-.visor button{position:fixed;width:50px;height:50px;border-radius:50%;border:1px solid var(--petroleo-3);background:rgba(15,42,48,.85);color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .15s}
+.visor button{position:fixed;width:50px;height:50px;border-radius:50%;border:1px solid var(--petroleo-3);background:rgba(20,20,20,.85);color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .15s}
 .visor button:hover{background:var(--petroleo-3)}
 .v-cerrar{top:18px;right:18px}
 .v-ant{left:18px;top:50%;transform:translateY(-50%)}
 .v-sig{right:18px;top:50%;transform:translateY(-50%)}
 .mecanico{display:grid;grid-template-columns:1fr 1.3fr;gap:72px;margin-top:100px;align-items:center}
-.mecanico blockquote{font-stretch:120%;font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:700;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}
+.mecanico blockquote{font-family:var(--serif);font-style:italic;font-stretch:100%;font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
 .mecanico blockquote::before{content:"";display:block;width:56px;height:5px;background:var(--amarillo);margin-bottom:24px}
 .mecanico p{color:var(--niebla);max-width:60ch}
 .mecanico p + p{margin-top:14px}
-.firma{margin-top:22px;color:#fff!important;font-weight:700}
+.firma{margin-top:22px;color:#fff!important;font-weight:600;font-family:var(--serif);font-style:italic;font-size:1.15rem}
 .firma small{display:block;color:#A9BDC1;font-weight:400}
 .cifras{display:flex;gap:48px;margin-top:30px;flex-wrap:wrap}
-.cifras div b{display:block;font-stretch:125%;font-size:2.7rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--amarillo);margin-bottom:4px}
+.cifras div b{display:block;font-family:var(--serif);font-style:italic;font-size:2.8rem;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--amarillo);margin-bottom:4px}
 .cifras div{color:var(--niebla);font-size:.93rem}
 
 /* preguntas */
 .faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px}
 .faq details{border-bottom:1px solid var(--linea)}
-.faq details:first-child{border-top:1px solid var(--grafito)}
+.faq details:first-child{border-top:1px solid var(--amarillo)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:600;font-size:1.1rem}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--concreto-2);border:1px solid var(--linea);position:relative;transition:background .15s}
@@ -319,7 +334,7 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 
 /* contacto */
 .contacto{background:var(--concreto-2)}
-.contacto-grid{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,42,48,.45)}
+.contacto-grid{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
 .datos{background:var(--petroleo);color:#fff;padding:52px}
 .datos h2{margin-bottom:16px}
 .datos .lead{color:var(--niebla);margin-bottom:34px}
@@ -331,14 +346,17 @@ h4{font-size:1rem;font-weight:700;font-stretch:110%;letter-spacing:0;line-height
 .datos dd a{text-decoration:none}
 .datos dd a:hover{text-decoration:underline}
 .horario{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 24px}
-.mapa{margin-top:34px;height:150px;border:1.5px dashed var(--petroleo-3);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#A9BDC1;font-size:.9rem;font-weight:500;text-align:center;padding:12px}
-form{background:#fff;padding:52px;display:grid;gap:18px;align-content:start}
-form h3{font-size:1.8rem}
+.mapa{margin-top:34px;height:200px;border:1px solid var(--petroleo-3);border-radius:8px;overflow:hidden;position:relative}
+.mapa::before{content:"";position:absolute;inset:0;border:1px solid rgba(212,175,55,.15);border-radius:8px;pointer-events:none;z-index:1}
+.mapa iframe{display:block;width:100%;height:100%;filter:invert(.92) hue-rotate(180deg) contrast(.85)}
+form{background:var(--petroleo-2);color:var(--grafito);padding:52px;display:grid;gap:18px;align-content:start}
+form h3{font-family:var(--serif);font-size:2rem;font-weight:600}
 form > p{color:var(--acero);margin-top:-6px}
 label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
 label em{font-style:normal;font-weight:400;color:var(--acero)}
-input,select,textarea{font:inherit;font-size:1rem;padding:.75em .9em;border:1.5px solid var(--linea);border-radius:6px;background:var(--concreto-2);color:var(--grafito);width:100%}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--petroleo);background:#fff;box-shadow:0 0 0 3px rgba(242,183,5,.45)}
+input,select,textarea{font:inherit;font-size:1rem;padding:.75em .9em;border:1.5px solid var(--petroleo-3);border-radius:6px;background:var(--concreto);color:var(--grafito);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amarillo);background:var(--petroleo);box-shadow:0 0 0 3px rgba(212,175,55,.25)}
+select option{background:var(--petroleo);color:var(--grafito)}
 textarea{min-height:110px;resize:vertical}
 .fila{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .form-error{color:var(--rojo);font-weight:600;font-size:.95rem;min-height:1.4em}
@@ -346,7 +364,7 @@ form .btn{width:100%}
 
 /* pie */
 footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95rem}
-.pie-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(36,81,91,.6)}
+.pie-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(42,42,42,.6)}
 .pie-grid .brand{color:#fff;margin-bottom:16px}
 .pie-grid p{max-width:34ch;line-height:1.5}
 .pie-grid h4{color:#fff;margin-bottom:14px}
@@ -380,7 +398,7 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
   .caption[hidden]{display:none}
   .caption [data-lucide]{width:16px;height:16px}
   .datos-bar{grid-template-columns:1fr 1fr}
-  .datos-bar > div{padding:20px 16px 20px 0;border-right:0;border-bottom:1px solid rgba(36,81,91,.6)}
+  .datos-bar > div{padding:20px 16px 20px 0;border-right:0;border-bottom:1px solid rgba(42,42,42,.6)}
   .pasos{grid-template-columns:repeat(2,1fr);row-gap:40px}
   .pasos::before,.pasos-fill{display:none}
   .mecanico,.faq-grid{grid-template-columns:1fr;gap:32px}
@@ -389,7 +407,7 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 @media (max-width:860px){
   .nav{display:none;position:absolute;top:var(--head);left:0;right:0;flex-direction:column;gap:0;background:var(--noche);border-bottom:1px solid var(--petroleo-3)}
   .nav.abierto{display:flex}
-  .nav a{display:block;padding:16px 32px;border-top:1px solid rgba(36,81,91,.6)}
+  .nav a{display:block;padding:16px 32px;border-top:1px solid rgba(42,42,42,.6)}
   .nav a::after{display:none}
   .menu-btn{display:block}
   .top .btn{display:none}
@@ -428,17 +446,17 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
-  <!-- logo: llave mecánica (trazo de Lucide) sobre placa amarilla -->
-  <symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#F2B705"/><g transform="translate(7.5 7.5) scale(1.04)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="#0B2026" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+  <!-- logo: llave mecánica (trazo de Lucide) sobre placa dorada -->
+  <symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#D4AF37"/><g transform="translate(7.5 7.5) scale(1.04)"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
   <symbol id="i-motor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h3l1.5-2h5L16 9h2v3h2v-2M20 14v-2M18 9v8h-4l-1.5 2h-4L7 17H5z"/><path d="M5 11H3v4h2M9 4h6M12 4v3"/></g></symbol>
   <symbol id="i-resorte" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10M7 21h10"/><path d="M8 6l8 2-8 2 8 2-8 2 8 2-8 2"/></g></symbol>
 </svg>
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Taller mecánico, inicio">
+    <a class="brand" href="#inicio" aria-label="Taller Automotriz Canasa, inicio">
       <svg aria-hidden="true"><use href="#logo"/></svg>
-      <span><b>Taller mecánico</b></span> <!-- EDITAR: aquí irá el nombre del taller -->
+      <span><b>Canasa</b><small>Taller automotriz · Gasolina</small></span>
     </a>
     <nav aria-label="Principal">
       <ul class="nav" id="nav">
@@ -460,9 +478,9 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 <!-- ======================= PORTADA + AUTO 3D ======================= -->
 <section class="hero" id="inicio">
   <div class="wrap hero-txt">
-    <h1><span class="l">Primero el diagnóstico.</span><span class="l l2">Después, solo la pieza que hace falta.</span></h1>
+    <h1><span class="l">Gasolina bien entregada,</span><span class="l l2">motor que responde como debe.</span></h1>
     <div class="hero-side">
-      <p class="lead">Revisamos tu auto con escáner y a mano, te explicamos qué tiene y te damos el presupuesto antes de tocar nada. Explora abajo cada pieza del auto.</p>
+      <p class="lead">Especialista en inyectores y sistema de combustible. Limpiamos, probamos y calibramos para que tu auto arranque parejo, gaste lo justo y no tiemble. Explora abajo el sistema de gasolina del auto.</p>
       <div class="ctas">
         <a class="btn btn-primary js-wa" href="#contacto" data-msg="Hola, quisiera agendar un diagnóstico para mi auto."><svg><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
         <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
@@ -494,12 +512,12 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
       </div>
       <div class="panel info" id="info" aria-live="polite">
         <div class="info-in" id="infoInicial">
-          <h3>Explora el auto</h3>
-          <p>Así revisamos un auto en el taller: pieza por pieza.</p>
+          <h3>Explora el sistema de gasolina</h3>
+          <p>Así vemos tu auto: pieza por pieza, con foco en el sistema de combustible.</p>
           <ul class="info-tips">
-            <li><i data-lucide="mouse-pointer-click"></i>Toca un punto amarillo o elige una pieza de la lista.</li>
+            <li><i data-lucide="mouse-pointer-click"></i>Toca un punto dorado o elige una pieza de la lista.</li>
             <li><i data-lucide="stethoscope"></i>En «Síntomas» elige lo que notas y te marcamos dónde suele estar la falla.</li>
-            <li><i data-lucide="move-3d"></i>Usa «Separar piezas» para ver cada parte por dentro.</li>
+            <li><i data-lucide="move-3d"></i>Usa «Separar piezas» para ver el sistema de combustible por dentro.</li>
           </ul>
         </div>
       </div>
@@ -507,10 +525,10 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
   </div>
 
   <div class="wrap datos-bar">
-    <div><i data-lucide="clock"></i><span><strong>Lunes a sábado</strong>8:00 a 19:00</span></div> <!-- EDITAR -->
-    <div><i data-lucide="fuel"></i><span><strong>Gasolina, GNV y diésel</strong>Todas las marcas</span></div>
-    <div><i data-lucide="shield-check"></i><span><strong>Garantía escrita</strong>En cada reparación</span></div>
-    <div><i data-lucide="map-pin"></i><span><strong>Zona [Zona], [Ciudad]</strong>Av. [Nombre] Nº [000]</span></div> <!-- EDITAR -->
+    <div><i data-lucide="clock"></i><span><strong>Lunes a sábado</strong>8:00 a 15:00</span></div>
+    <div><i data-lucide="fuel"></i><span><strong>Solo gasolina</strong>Todas las marcas</span></div>
+    <div><i data-lucide="shield-check"></i><span><strong>Garantía escrita</strong>3 meses en cada trabajo</span></div>
+    <div><i data-lucide="map-pin"></i><span><strong>Su Severino 35</strong>Oruro, Bolivia</span></div>
   </div>
 </section>
 
@@ -518,70 +536,56 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 <section class="sec" id="servicios">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Lo que hacemos en el taller</h2>
-      <p class="lead">Desde el cambio de aceite hasta el arreglo del motor. Si no sabes qué necesita tu auto, empezamos por el diagnóstico.</p>
+      <h2>Lo que hacemos con tu gasolina</h2>
+      <p class="lead">Desde la limpieza de inyectores hasta la calibración del carburador. Si tu auto gasta más, tieme o no arranca parejo, el problema casi siempre está en el sistema de combustible.</p>
     </div>
     <div class="servicios">
       <article class="serv">
+        <div class="ico"><i data-lucide="waves"></i></div>
+        <h3>Limpieza de inyectores</h3>
+        <p>Ultrasonido que quita la carbonilla y el barniz que tapan los inyectores. El combustible vuelve a pulverizar fino.</p>
+        <ul><li>Ultrasonido</li><li>Carbonilla</li><li>Pulverización</li></ul>
+        <button class="ver3d" data-parte="combustible"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
+      </article>
+      <article class="serv">
+        <div class="ico"><i data-lucide="flask-conical"></i></div>
+        <h3>Prueba de inyectores</h3>
+        <p>Probamos cada inyector en probetas para comparar cuánto combustible entrega y cómo pulveriza. Te mostramos la diferencia.</p>
+        <ul><li>Caudal</li><li>Pulverización</li><li>Comparación</li></ul>
+        <button class="ver3d" data-parte="combustible"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
+      </article>
+      <article class="serv">
+        <div class="ico"><i data-lucide="settings-2"></i></div>
+        <h3>Carburadores</h3>
+        <p>Limpieza, ajuste y reparación de carburadores de autos antiguos. Mezcla aire-combustible pareja para que no se ahogue.</p>
+        <ul><li>Limpieza</li><li>Ajuste</li><li>Mezcla</li></ul>
+        <button class="ver3d" data-parte="combustible"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
+      </article>
+      <article class="serv">
+        <div class="ico"><i data-lucide="gauge"></i></div>
+        <h3>Bomba de gasolina</h3>
+        <p>Medimos presión y caudal de la bomba. Si está débil, el motor pierde fuerza al acelerar o cuesta arrancar.</p>
+        <ul><li>Presión</li><li>Caudal</li><li>Regulador</li></ul>
+        <button class="ver3d" data-parte="combustible"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
+      </article>
+      <article class="serv">
         <div class="ico"><i data-lucide="scan-line"></i></div>
         <h3>Diagnóstico por escáner</h3>
-        <p>Leemos los códigos de falla de la computadora del auto y confirmamos con pruebas a mano.</p>
-        <ul><li>Check engine</li><li>Sensores</li><li>Reporte</li></ul>
+        <p>Leemos los códigos de falla relacionados con combustible: sensores de oxígeno, flujo de aire, misfire y mezcla.</p>
+        <ul><li>Check engine</li><li>Sensor O₂</li><li>Misfire</li></ul>
         <button class="ver3d" data-tab="s"><i data-lucide="rotate-3d"></i>Probar por síntoma</button>
       </article>
       <article class="serv">
-        <div class="ico"><i data-lucide="droplets"></i></div>
-        <h3>Mantenimiento</h3>
-        <p>Cambio de aceite y filtros, niveles, correas y bujías según el kilometraje.</p>
-        <ul><li>5.000 / 10.000 km</li><li>Filtros</li><li>Afinado</li></ul>
+        <div class="ico"><i data-lucide="filter"></i></div>
+        <h3>Filtros y bujías</h3>
+        <p>Cambio de filtro de gasolina, filtro de aire y bujías. El mantenimiento que cuida los inyectores y el rendimiento.</p>
+        <ul><li>Filtro gasolina</li><li>Filtro aire</li><li>Bujías</li></ul>
         <button class="ver3d" data-parte="motor"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
-      </article>
-      <article class="serv">
-        <div class="ico"><i data-lucide="disc-3"></i></div>
-        <h3>Frenos</h3>
-        <p>Pastillas, discos, tambores, líquido y ABS. Te mostramos la pieza vieja.</p>
-        <ul><li>Pastillas</li><li>Discos</li><li>ABS</li></ul>
-        <button class="ver3d" data-parte="frenos"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
-      </article>
-      <article class="serv">
-        <div class="ico"><svg><use href="#i-resorte"/></svg></div>
-        <h3>Suspensión y dirección</h3>
-        <p>Amortiguadores, rótulas, terminales, bujes, alineado y balanceo.</p>
-        <ul><li>Amortiguadores</li><li>Tren delantero</li><li>Alineado</li></ul>
-        <button class="ver3d" data-parte="suspension"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
-      </article>
-      <article class="serv">
-        <div class="ico"><svg><use href="#i-motor"/></svg></div>
-        <h3>Motor</h3>
-        <p>Fugas, empaquetaduras, kit de distribución y reparación completa de motor.</p>
-        <ul><li>Distribución</li><li>Empaquetaduras</li><li>Rectificado</li></ul>
-        <button class="ver3d" data-parte="motor"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
-      </article>
-      <article class="serv">
-        <div class="ico"><i data-lucide="zap"></i></div>
-        <h3>Sistema eléctrico</h3>
-        <p>Batería, alternador, arranque, luces y cortocircuitos que nadie encuentra.</p>
-        <ul><li>Carga</li><li>Arranque</li><li>Cableado</li></ul>
-        <button class="ver3d" data-parte="bateria"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
-      </article>
-      <article class="serv">
-        <div class="ico"><i data-lucide="fuel"></i></div>
-        <h3>Sistemas a GNV</h3>
-        <p>Regulación del equipo a gas, reductor, mangueras y prueba de fugas.</p>
-        <ul><li>Regulación</li><li>Reductor</li><li>Fugas</li></ul>
-        <button class="ver3d" data-parte="gnv"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
-      </article>
-      <article class="serv">
-        <div class="ico"><i data-lucide="cog"></i></div>
-        <h3>Caja y embrague</h3>
-        <p>Kit de embrague, aceite de caja y cajas mecánicas y automáticas.</p>
-        <ul><li>Embrague</li><li>Aceite de caja</li><li>Palieres</li></ul>
-        <button class="ver3d" data-parte="caja"><i data-lucide="rotate-3d"></i>Ver en el auto 3D</button>
       </article>
     </div>
     <div class="marcas-fila">
       <strong>Atendemos todas las marcas</strong>
-      <ul><li>Toyota</li><li>Nissan</li><li>Suzuki</li><li>Hyundai</li><li>Kia</li><li>Mitsubishi</li><li>Volkswagen</li><li>Chevrolet</li><li>Honda</li><li>Mazda</li></ul>
+      <ul><li>Toyota</li><li>Nissan</li><li>Suzuki</li><li>Hyundai</li><li>Kia</li><li>Mitsubishi</li><li>Volkswagen</li><li>Chevrolet</li><li>Honda</li><li>Mazda</li><li>JAC</li><li>Subaru</li></ul>
     </div>
   </div>
 </section>
@@ -609,24 +613,24 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 <section class="sec proceso" id="proceso">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Cómo trabajamos con tu auto</h2>
+      <h2>Cómo trabajamos con tu gasolina</h2>
       <p class="lead">El mismo orden cada vez. Tú apruebas el trabajo antes de que empecemos, y te avisamos si aparece algo nuevo.</p>
     </div>
     <div style="position:relative">
       <span class="pasos-fill" id="pasosFill" aria-hidden="true"></span>
       <ol class="pasos" id="pasos">
-        <li class="paso"><span class="paso-num">1</span><h3>Recepción</h3><p>Anotamos lo que notas, el kilometraje y el estado del auto al llegar.</p></li>
-        <li class="paso"><span class="paso-num">2</span><h3>Diagnóstico</h3><p>Escáner y prueba física. Encontramos la causa, no solo el síntoma.</p></li>
-        <li class="paso"><span class="paso-num">3</span><h3>Presupuesto</h3><p>Te enviamos el detalle de repuestos y mano de obra por WhatsApp.</p></li>
-        <li class="paso"><span class="paso-num">4</span><h3>Reparación</h3><p>Trabajamos con repuestos de calidad y te mandamos fotos del avance.</p></li>
-        <li class="paso"><span class="paso-num">5</span><h3>Entrega</h3><p>Prueba de ruta, piezas cambiadas en tu mano y garantía por escrito.</p></li>
+        <li class="paso"><span class="paso-num">1</span><h3>Recepción</h3><p>Anotamos lo que notas, el kilometraje y cuándo fue la última limpieza de inyectores.</p></li>
+        <li class="paso"><span class="paso-num">2</span><h3>Diagnóstico</h3><p>Escáner y prueba de presión de combustible. Encontramos la causa, no solo el síntoma.</p></li>
+        <li class="paso"><span class="paso-num">3</span><h3>Presupuesto</h3><p>Te enviamos el detalle de repuestos y mano de obra por WhatsApp antes de tocar nada.</p></li>
+        <li class="paso"><span class="paso-num">4</span><h3>Trabajo</h3><p>Limpiamos y probamos los inyectores, te mandamos fotos del antes y el después.</p></li>
+        <li class="paso"><span class="paso-num">5</span><h3>Entrega</h3><p>Prueba de ruta, inyectores en tu mano y garantía por escrito de 3 meses.</p></li>
       </ol>
     </div>
     <div class="garantia">
       <div class="ico"><i data-lucide="shield-check"></i></div>
       <div>
         <h3>Garantía por escrito en cada trabajo</h3>
-        <p>Si algo de lo que arreglamos falla dentro del plazo de garantía, lo revisamos sin costo.</p> <!-- EDITAR: plazo real -->
+        <p>Si algo de lo que arreglamos falla dentro de los 3 meses de garantía, lo revisamos sin costo.</p>
       </div>
       <a class="btn btn-primary js-wa" href="#contacto" data-msg="Hola, quisiera consultar sobre la garantía de sus trabajos."><svg><use href="#i-wa"/></svg>Consultar</a>
     </div>
@@ -637,8 +641,8 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 <section class="sec oscuro" id="taller">
   <div class="wrap">
     <div class="sec-head">
-      <h2>El taller</h2>
-      <p class="lead">Área de trabajo techada, grúa para motores y herramienta para cada trabajo. Puedes pasar a ver tu auto cuando quieras.</p>
+      <h2>Taller Automotriz Canasa</h2>
+      <p class="lead">Máquina de ultrasonido, banco de prueba de inyectores con probetas y equipos de diagnóstico de combustible. Puedes pasar a ver cómo trabajamos.</p>
     </div>
     <!-- Las mejores fotos del taller (toca para ampliar) -->
     <div class="taller-grid" id="tallerGrid">
@@ -652,14 +656,14 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
       <figure class="foto g8"><button type="button" data-i="7"><img src="img/revision-suspension.webp" alt="Camioneta con el capó abierto y la gata bajo la suspensión delantera" width="1400" height="1050" loading="lazy" decoding="async"></button><figcaption>Revisión de suspensión delantera</figcaption></figure>
     </div>
     <div class="mecanico">
-      <blockquote>“Un auto bien arreglado no vuelve al taller por lo mismo.”</blockquote>
+      <blockquote>“Inyectores limpios, motor parejo. Gasolina bien entregada, problema resuelto.”</blockquote>
       <div>
-        <p>Detrás de cada trabajo está un mecánico con años de experiencia en autos a gasolina, GNV y diésel. Aprendió el oficio desmontando motores y hoy trabaja también con escáner y equipos de diagnóstico modernos.</p>
+        <p>Detrás de cada trabajo está un especialista con años de experiencia en sistemas de gasolina e inyectores. Aprendió el oficio desmontando carburadores y hoy trabaja con máquinas de ultrasonido y equipos de diagnóstico de combustible modernos.</p>
         <p>La forma de trabajar no cambia: explicar al cliente lo que tiene su auto con palabras claras, cobrar lo justo y entregar a tiempo.</p>
-        <p class="firma">Don [Nombre del mecánico]<small>Fundador y jefe de taller</small></p> <!-- EDITAR -->
+        <p class="firma">Don Josué<small>Especialista en gasolina e inyectores</small></p>
         <div class="cifras">
-          <div><b data-count="20" data-suf="+">20+</b>años en el oficio</div> <!-- EDITAR -->
-          <div><b data-count="3">3</b>tipos de combustible</div>
+          <div><b data-count="15" data-suf="+">15+</b>años en el oficio</div>
+          <div><b data-count="1">1</b>tipo de combustible</div>
           <div><b data-count="6">6</b>días a la semana</div>
         </div>
       </div>
@@ -671,8 +675,8 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 <section class="sec mas-fotos" id="fotos">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Más trabajos del taller</h2>
-      <p class="lead">El día a día en el taller: autos en reparación, motores abiertos y trabajo en el patio. Toca una foto para verla en grande.</p>
+      <h2>Más trabajos con gasolina</h2>
+      <p class="lead">El día a día: inyectores en la máquina de ultrasonido, probetas comparando caudal y motores abiertos para llegar al sistema de combustible. Toca una foto para verla en grande.</p>
     </div>
     <div class="mini-grid" id="miniGrid"></div>
     <div class="mas-acc"><button type="button" class="btn btn-sec" id="verMas" aria-expanded="false"></button></div>
@@ -694,16 +698,16 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
       <p class="lead" style="margin-top:20px">¿Tienes otra duda? Escríbenos y te respondemos el mismo día.</p>
     </div>
     <div>
-      <details><summary>¿Cuánto tarda un diagnóstico?<i aria-hidden="true"></i></summary>
-        <p>Un diagnóstico con escáner suele tomar entre 30 minutos y una hora. Si la falla necesita desarmar algo, te avisamos el tiempo antes de empezar.</p></details>
-      <details><summary>¿Me cobran el diagnóstico si hago la reparación con ustedes?<i aria-hidden="true"></i></summary>
-        <p>Consúltanos por WhatsApp: según el trabajo, el costo del diagnóstico se descuenta del total de la reparación.</p></details> <!-- EDITAR: política real -->
-      <details><summary>¿Puedo llevar mis propios repuestos?<i aria-hidden="true"></i></summary>
-        <p>Sí. Revisamos que sean los correctos antes de instalarlos. La garantía en ese caso cubre la mano de obra, no la pieza.</p></details>
-      <details><summary>¿Trabajan autos a GNV y diésel?<i aria-hidden="true"></i></summary>
-        <p>Sí, trabajamos autos a gasolina, a gas natural vehicular y diésel, incluidas vagonetas y camionetas.</p></details>
-      <details><summary>¿Cómo sé en qué va mi auto?<i aria-hidden="true"></i></summary>
-        <p>Te mandamos fotos y mensajes por WhatsApp en cada paso: diagnóstico, presupuesto, avance y cuando está listo para recoger.</p></details>
+      <details><summary>¿Cuánto tarda la limpieza de inyectores?<i aria-hidden="true"></i></summary>
+        <p>La limpieza por ultrasonido más la prueba en probetas suele tomar entre 1 y 2 horas, según el número de inyectores y el nivel de suciedad.</p></details>
+      <details><summary>¿Cada cuánto debo limpiar los inyectores?<i aria-hidden="true"></i></summary>
+        <p>Como regla general, cada 30.000 a 40.000 km. Si notas tirones, gasto alto o cuesta arrancar, puede ser hora de limpiarlos antes.</p></details>
+      <details><summary>¿Notaré diferencia después de la limpieza?<i aria-hidden="true"></i></summary>
+        <p>Si los inyectores estaban sucios, sí: arranque más parejo, menos tirones y mejor respuesta al acelerar. Te mostramos el antes y el después en las probetas.</p></details>
+      <details><summary>¿Trabajan autos a gasolina únicamente?<i aria-hidden="true"></i></summary>
+        <p>Sí, somos especialistas en autos a gasolina. No trabajamos GNV ni diésel, pero atendemos vagonetas y camionetas a gasolina de todas las marcas.</p></details>
+      <details><summary>¿También trabajan carburadores?<i aria-hidden="true"></i></summary>
+        <p>Sí. Limpiamos, ajustamos y reparamos carburadores de autos antiguos. La mezcla aire-combustible es nuestra especialidad, venga por inyector o por carburador.</p></details>
     </div>
   </div>
 </section>
@@ -714,14 +718,14 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
     <div class="contacto-grid">
       <div class="datos">
         <h2>Trae tu auto</h2>
-        <p class="lead">Pasa sin cita para una revisión rápida, o agenda por WhatsApp y te esperamos.</p>
+        <p class="lead">Pasa sin cita para una revisión rápida del sistema de combustible, o agenda por WhatsApp y te esperamos.</p>
         <dl>
-          <div><i data-lucide="map-pin"></i><dt>Dirección</dt><dd>Av. [Nombre de la avenida] Nº [000], zona [Zona], [Ciudad]</dd></div> <!-- EDITAR -->
-          <div><i data-lucide="phone"></i><dt>WhatsApp y llamadas</dt><dd><a href="tel:+59170000000">+591 700 00000</a></dd></div> <!-- EDITAR -->
+          <div><i data-lucide="map-pin"></i><dt>Dirección</dt><dd>Su Severino 35, Oruro, Bolivia</dd></div>
+          <div><i data-lucide="phone"></i><dt>WhatsApp y llamadas</dt><dd><a href="tel:+59167937042">+591 679 37042</a></dd></div>
           <div><i data-lucide="clock"></i><dt>Horario</dt>
-            <dd class="horario"><span>Lunes a viernes</span><span>8:00 – 19:00</span><span>Sábado</span><span>8:00 – 13:00</span><span>Domingo</span><span>Cerrado</span></dd></div> <!-- EDITAR -->
+            <dd class="horario"><span>Lunes a viernes</span><span>8:00 – 15:00</span><span>Sábado</span><span>8:00 – 13:00</span><span>Domingo</span><span>Cerrado</span></dd></div>
         </dl>
-        <div class="mapa">Aquí irá el mapa de Google con la ubicación del taller</div>
+        <div class="mapa"><iframe src="https://www.google.com/maps?q=Su+Severino+35,+Oruro,+Bolivia&output=embed" width="100%" height="100%" style="border:0;min-height:150px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa: Su Severino 35, Oruro, Bolivia"></iframe></div>
       </div>
       <form id="form" novalidate>
         <h3>Agenda tu revisión</h3>
@@ -733,18 +737,15 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
         </div>
         <label>¿Qué necesitas?
           <select name="servicio">
-            <option>Diagnóstico general</option>
-            <option>Mantenimiento / cambio de aceite</option>
-            <option>Frenos</option>
-            <option>Suspensión y dirección</option>
-            <option>Motor</option>
-            <option>Sistema eléctrico</option>
-            <option>Sistema a GNV</option>
-            <option>Caja y embrague</option>
             <option>Limpieza de inyectores</option>
+            <option>Prueba de inyectores</option>
+            <option>Carburadores</option>
+            <option>Bomba de gasolina</option>
+            <option>Diagnóstico por escáner</option>
+            <option>Filtros y bujías</option>
           </select>
         </label>
-        <label><span>Cuéntanos qué notas <em>(opcional)</em></span><textarea name="detalle" id="detalle" placeholder="Ej.: hace ruido al frenar desde hace una semana"></textarea></label>
+        <label><span>Cuéntanos qué notas <em>(opcional)</em></span><textarea name="detalle" id="detalle" placeholder="Ej.: tirones al acelerar y gasta más gasolina desde hace un mes"></textarea></label>
         <p class="form-error" id="formError" role="alert"></p>
         <button class="btn btn-primary" type="submit"><svg><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
       </form>
@@ -757,14 +758,14 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
   <div class="wrap">
     <div class="pie-grid">
       <div>
-        <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span><b>Taller mecánico</b></span></a>
-        <p>Diagnóstico y reparación automotriz en [Ciudad], Bolivia. Gasolina, GNV y diésel.</p> <!-- EDITAR -->
+        <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span><b>Canasa</b><small>Taller automotriz · Gasolina</small></span></a>
+        <p>Taller Automotriz Canasa — especialista en gasolina e inyectores en Oruro, Bolivia.</p>
       </div>
       <div><h4>Taller</h4><ul><li><a href="#explorar">Explorar el auto</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#inyectores">Limpieza de inyectores</a></li><li><a href="#fotos">Fotos del taller</a></li><li><a href="#preguntas">Preguntas</a></li></ul></div>
-      <div><h4>Contacto</h4><ul><li><a class="js-wa" href="#contacto" data-msg="Hola, quisiera hacer una consulta.">WhatsApp</a></li><li><a href="tel:+59170000000">+591 700 00000</a></li><li>Av. [Nombre] Nº [000]</li></ul></div> <!-- EDITAR -->
-      <div><h4>Horario</h4><ul><li>Lunes a viernes, 8:00 – 19:00</li><li>Sábado, 8:00 – 13:00</li><li>Domingo cerrado</li></ul></div> <!-- EDITAR -->
+      <div><h4>Contacto</h4><ul><li><a class="js-wa" href="#contacto" data-msg="Hola, quisiera hacer una consulta.">WhatsApp</a></li><li><a href="tel:+59167937042">+591 679 37042</a></li><li>Su Severino 35</li></ul></div>
+      <div><h4>Horario</h4><ul><li>Lunes a viernes, 8:00 – 15:00</li><li>Sábado, 8:00 – 13:00</li><li>Domingo cerrado</li></ul></div>
     </div>
-    <div class="pie-base"><span>© <span id="anio"></span> Taller mecánico</span><span>[Ciudad], Bolivia</span></div>
+    <div class="pie-base"><span>© <span id="anio"></span> Taller Automotriz Canasa</span><span>Oruro, Bolivia</span></div>
   </div>
 </footer>
 
@@ -773,36 +774,31 @@ footer{background:var(--noche);color:#8FA6AB;padding:72px 0 28px;font-size:.95re
 <!-- =================== Datos y lógica de la página =================== -->
 <script>
 /* EDITAR: número de WhatsApp con código de país, sin + ni espacios */
-const WHATSAPP = "59170000000";
+const WHATSAPP = "59167937042";
 const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const movil = () => matchMedia("(max-width:980px)").matches;
 
 /* Piezas del auto 3D */
 const PARTES = {
-  motor:      { nombre:"Motor", texto:"El corazón del auto. Revisamos fugas, compresión, distribución, bujías y bobinas.", senales:["Luz de check engine encendida","Pierde fuerza o tironea","Humo azul o negro por el escape"], servicio:"Motor" },
-  radiador:   { nombre:"Radiador", texto:"Mantiene el motor a la temperatura correcta. Revisamos refrigerante, mangueras, termostato y electroventilador.", senales:["La aguja de temperatura sube","Charco verde o rosado bajo el auto","Olor dulce al apagar el motor"], servicio:"Motor" },
-  bateria:    { nombre:"Batería y carga", texto:"Batería, alternador y motor de arranque. Medimos carga y consumo para que el auto arranque siempre.", senales:["Cuesta arrancar en la mañana","Las luces bajan de intensidad","Hace clic y no arranca"], servicio:"Sistema eléctrico" },
-  caja:       { nombre:"Caja y embrague", texto:"Lleva la fuerza del motor a las ruedas. Revisamos embrague, aceite de caja y palieres.", senales:["Patina el embrague","Cuesta meter los cambios","Golpeteo al girar"], servicio:"Caja y embrague" },
-  frenos:     { nombre:"Frenos", texto:"Disco, pastillas y mordaza en cada rueda. Medimos el desgaste y cambiamos solo lo necesario.", senales:["Chilla o rechina al frenar","Pedal esponjoso o bajo","Se va a un lado al frenar"], servicio:"Frenos" },
-  suspension: { nombre:"Suspensión", texto:"Resortes, amortiguadores, rótulas y bujes. Dan estabilidad al auto y cuidan las llantas.", senales:["Golpes en los baches","El auto rebota de más","Llantas gastadas de forma dispareja"], servicio:"Suspensión y dirección" },
-  llantas:    { nombre:"Llantas y alineado", texto:"Alineado, balanceo y revisión de llantas y aros para que el auto vaya derecho y sin vibrar.", senales:["Vibra el volante","Se va hacia un lado","Llantas gastadas por un costado"], servicio:"Suspensión y dirección" },
-  escape:     { nombre:"Escape", texto:"Múltiple, catalizador y silenciador. Revisamos fugas, ruidos y emisiones.", senales:["Ruido fuerte al acelerar","Olor a gases dentro del auto","Golpeteo debajo del auto"], servicio:"Diagnóstico general" },
-  gnv:        { nombre:"GNV y combustible", texto:"Cilindro de GNV, reductor, mangueras y tanque de gasolina. Regulación y prueba de fugas.", senales:["Olor a gas","Pierde fuerza a GNV","Consume más de lo normal"], servicio:"Sistema a GNV" },
+  motor:      { nombre:"Motor e inyectores", texto:"Donde se quema la gasolina. Nuestra especialidad: revisamos inyectores, bujías, sensor de oxígeno y compresión para que la mezcla queme pareja.", senales:["Luz de check engine encendida","Pierde fuerza o tironea","Humo azul o negro por el escape"], servicio:"Limpieza de inyectores" },
+  combustible: { nombre:"Bomba y tanque de gasolina", texto:"Bomba, filtro, regulador y tanque de gasolina. Medimos presión y caudal para que el combustible llegue bien a los inyectores.", senales:["Cuesta arrancar en frío","Tirones al acelerar","Consumo más alto de lo normal"], servicio:"Bomba de gasolina" },
+  radiador:   { nombre:"Enfriamiento del motor", texto:"Mantiene el motor a temperatura correcta. Si se calienta, la mezcla de gasolina se altera y el auto pierde fuerza.", senales:["La aguja de temperatura sube","Charco verde o rosado bajo el auto","Olor dulce al apagar el motor"], servicio:"Diagnóstico por escáner" },
+  escape:     { nombre:"Escape y emisiones", texto:"Por donde salen los gases de la combustión. Si huele a gasolina sin quemar, el problema está en la mezcla o en los inyectores.", senales:["Ruido fuerte al acelerar","Olor a gases o gasolina dentro del auto","Humo negro por el escape"], servicio:"Diagnóstico por escáner" },
+  bateria:    { nombre:"Arranque y carga", texto:"Batería y motor de arranque. Si cuesta arrancar, también puede ser la bomba de gasolina. Lo medimos y descartamos.", senales:["Cuesta arrancar en la mañana","Las luces bajan de intensidad","Hace clic y no arranca"], servicio:"Diagnóstico por escáner" },
 };
-const ORDEN = ["motor","radiador","bateria","caja","frenos","suspension","llantas","escape","gnv"];
+const ORDEN = ["motor","combustible","radiador","escape","bateria"];
 
 const SINTOMAS = [
-  { txt:"Chilla al frenar", u:3, titulo:"Revisión de frenos", p:["frenos"], causas:["Pastillas gastadas hasta el metal","Discos rayados o deformados","Mordaza trabada"], consejo:"Si el pedal se siente esponjoso o baja más de lo normal, maneja lo mínimo y tráelo cuanto antes.", serv:"Frenos" },
-  { txt:"Luz de motor encendida", u:2, titulo:"Diagnóstico por escáner", p:["motor"], causas:["Sensor de oxígeno o de flujo de aire","Bujías o bobinas fallando","Tapa de combustible floja o fuga de vacío"], consejo:"Si la luz parpadea, el motor está fallando ahora mismo: evita acelerar fuerte hasta revisarlo.", serv:"Diagnóstico general" },
-  { txt:"Se calienta el motor", u:3, titulo:"Sistema de enfriamiento", p:["radiador","motor"], causas:["Falta de refrigerante por una fuga","Termostato o bomba de agua dañados","Radiador tapado o electroventilador sin funcionar"], consejo:"Detente y apaga el motor si la aguja llega a rojo. Seguir manejando puede dañar la culata.", serv:"Motor" },
-  { txt:"Vibra el volante", u:2, titulo:"Llantas y tren delantero", p:["llantas","suspension"], causas:["Llantas desbalanceadas","Rótulas o terminales con juego","Discos de freno deformados (si vibra al frenar)"], consejo:"Un balanceo y alineado suelen resolverlo. Si además suena al girar, revisamos el tren delantero.", serv:"Suspensión y dirección" },
-  { txt:"Cuesta arrancar", u:2, titulo:"Carga y arranque", p:["bateria"], causas:["Batería débil o bornes sulfatados","Motor de arranque gastado","Bomba de combustible con poca presión"], consejo:"Si hace clic pero no gira, casi siempre es batería o arranque. Lo medimos en minutos.", serv:"Sistema eléctrico" },
-  { txt:"Se va hacia un lado", u:2, titulo:"Alineado y frenos", p:["llantas","frenos"], causas:["Alineado desajustado","Presión distinta entre llantas","Freno pegado en una rueda"], consejo:"Revisa primero la presión de las llantas. Si sigue igual, el alineado lo corrige.", serv:"Suspensión y dirección" },
-  { txt:"Gasta más combustible", u:1, titulo:"Afinado y GNV", p:["motor","gnv"], causas:["Filtro de aire sucio","Bujías o inyectores gastados","Equipo de GNV desregulado"], consejo:"No es urgente, pero un afinado a tiempo te devuelve el rendimiento y cuida el motor.", serv:"Mantenimiento / cambio de aceite" },
-  { txt:"Suena en los baches", u:2, titulo:"Suspensión", p:["suspension"], causas:["Amortiguadores vencidos","Bujes o gomas de barra estabilizadora","Bases de amortiguador sueltas"], consejo:"Un golpe metálico al pasar rompemuelles conviene revisarlo pronto: afecta el frenado.", serv:"Suspensión y dirección" },
-  { txt:"Patina el embrague", u:2, titulo:"Caja y embrague", p:["caja"], causas:["Disco de embrague gastado","Cable o bomba de embrague mal regulados","Fuga de aceite sobre el disco"], consejo:"Si el motor sube de vueltas pero el auto no avanza igual, el disco está llegando a su fin.", serv:"Caja y embrague" },
-  { txt:"Ruido fuerte del escape", u:1, titulo:"Escape", p:["escape"], causas:["Silenciador roto o picado","Empaquetadura del múltiple quemada","Soportes del escape sueltos"], consejo:"Si sientes olor a gases dentro del auto, maneja con las ventanas abiertas y tráelo pronto.", serv:"Diagnóstico general" },
+  { txt:"Cuesta arrancar en frío", u:2, titulo:"Sistema de combustible", p:["combustible","motor"], causas:["Inyectores sucios que no pulverizan fino","Bomba de gasolina con poca presión","Bujías gastadas o filtro de aire tapado"], consejo:"Si tarda en agarrar en la mañana pero después anda bien, casi siempre son inyectores o bujías.", serv:"Limpieza de inyectores" },
+  { txt:"Tirones al acelerar", u:2, titulo:"Inyectores y combustible", p:["combustible","motor"], causas:["Inyectores con caudal desparejo","Filtro de gasolina parcialmente tapado","Bujías o bobinas fallando"], consejo:"Si el motor tiembla sólo al acelerar y no en ralentí, revisamos inyectores y encendido.", serv:"Limpieza de inyectores" },
+  { txt:"Gasta más combustible", u:1, titulo:"Afinado del sistema de gasolina", p:["combustible","motor"], causas:["Filtro de aire o gasolina sucio","Inyectores entregando de más","Bujías gastadas que no queman bien"], consejo:"No es urgente, pero una limpieza de inyectores y cambio de filtros te devuelve el rendimiento.", serv:"Limpieza de inyectores" },
+  { txt:"Luz de motor encendida", u:2, titulo:"Diagnóstico por escáner", p:["motor"], causas:["Sensor de oxígeno leyendo mal la mezcla","Misfire por bujías o inyectores","Tapa de combustible floja o fuga de vacío"], consejo:"Si la luz parpadea, el motor está fallando ahora mismo: evita acelerar fuerte hasta revisarlo.", serv:"Diagnóstico por escáner" },
+  { txt:"Tieme en ralentí", u:2, titulo:"Mezcla y combustible", p:["combustible","motor"], causas:["Inyectores sucios con caudal desparejo","Bujías gastadas o con carbonilla","Sensor de ralentí o de flujo de aire"], consejo:"Si el motor tiembla parado pero al acelerar mejora, casi siempre son inyectores sucios.", serv:"Limpieza de inyectores" },
+  { txt:"Humo negro del escape", u:2, titulo:"Mezcla rica", p:["combustible","escape"], causas:["Inyectores que entregan demasiado combustible","Sensor de oxígeno dañado","Filtro de aire muy tapado"], consejo:"Humo negro significa que se quema gasolina de más. Conviene revisar pronto para no gastar de más.", serv:"Limpieza de inyectores" },
+  { txt:"Pierde fuerza al subir", u:2, titulo:"Bomba y filtro de gasolina", p:["combustible","motor"], causas:["Bomba de gasolina con poca presión","Filtro de gasolina tapado","Inyectores con caudal bajo"], consejo:"Si el auto no sube como antes, primero medimos presión de bomba y caudal de inyectores.", serv:"Bomba de gasolina" },
+  { txt:"Huele a gasolina", u:3, titulo:"Fuga o mezcla rica", p:["combustible","escape"], causas:["Fuga en manguera o regulador de combustible","Inyectores goteando al apagar","Mezcla demasiado rica por sensor dañado"], consejo:"Si hueles gasolina fuerte dentro o fuera del auto, revisa cuanto antes: puede ser fuga.", serv:"Diagnóstico por escáner" },
+  { txt:"Se calienta el motor", u:3, titulo:"Sistema de enfriamiento", p:["radiador","motor"], causas:["Falta de refrigerante por una fuga","Termostato o bomba de agua dañados","Radiador tapado o electroventilador sin funcionar"], consejo:"Detente y apaga el motor si la aguja llega a rojo. Seguir manejando puede dañar la culata.", serv:"Diagnóstico por escáner" },
 ];
 const URG = {1:"Puede esperar", 2:"Revisar pronto", 3:"Revisar ya"};
 window.TALLER = { PARTES, ORDEN };
@@ -907,7 +903,14 @@ bReset.addEventListener("click", () => { limpiar(); bSep.setAttribute("aria-pres
 window.ui = {
   elegirParte: id => elegirParte(id, false),
   estadoRayos: on => bRayos.setAttribute("aria-pressed", on),
-  listo: () => [bRayos, bSep, bReset].forEach(b => b.disabled = false),
+  listo: () => {
+    [bRayos, bSep, bReset].forEach(b => b.disabled = false);
+    /* Auto-reveal: después de 2.8s muestra el sistema de combustible si el usuario no tocó nada */
+    setTimeout(() => {
+      const activo = document.querySelector('.pieza[aria-pressed="true"], .sintoma[aria-pressed="true"]');
+      if (!activo) elegirParte("combustible", false);
+    }, 2800);
+  },
 };
 
 /* botones "Ver en el auto 3D" de servicios */
@@ -1027,7 +1030,7 @@ try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:"high
 catch (e) { fallo("Este navegador no puede mostrar gráficos 3D. El resto de la página funciona normal."); throw e; }
 
 const { PARTES, ORDEN } = window.TALLER;
-const FONDO = 0x0B2026;
+const FONDO = 0x0A0A0A;
 renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
@@ -1100,7 +1103,7 @@ const nuevoMat = n => ("clearcoat" in BASE[n]) ? new THREE.MeshPhysicalMaterial(
 
 /* registro de piezas */
 const P = {};
-const parte = id => (P[id] ??= { id, mats:new Map(), meshes:[], h:0, d:0, col:new THREE.Color(0xF2B705), ancla:null });
+const parte = id => (P[id] ??= { id, mats:new Map(), meshes:[], h:0, d:0, col:new THREE.Color(0xD4AF37), ancla:null });
 function pieza(id, geo, mat, padre, x=0, y=0, z=0){
   const p = parte(id); let m = p.mats.get(mat);
   if (!m){ m = nuevoMat(mat); p.mats.set(mat, m); }
@@ -1305,15 +1308,11 @@ pieza("escape", cilX(.06, .3), "escape", es, -.4, .175, .21);
 pieza("escape", RB(.5, .15, .28, .05), "escape", es, -1.82, .24, .33);
 pieza("escape", cilX(.032, .3), "acero", es, -2.18, .22, .4);
 
-/* ================= GNV Y TANQUE ================= */
-const gv = grupo(auto, -1.74, 0, 0); separa(gv, -.6, 1.0, 0); ancla("gnv", gv, 0, .82, 0);
-const cap = new THREE.CapsuleGeometry(.16, .6, 8, 32); cap.rotateX(Math.PI/2);
-pieza("gnv", cap, "verde", gv, 0, .6, 0);
-for (const z of [-.2, .2]) pieza("gnv", new THREE.TorusGeometry(.166, .012, 8, 40), "negro", gv, 0, .6, z);
-pieza("gnv", cilZ(.03, .03, .08), "acero", gv, 0, .6, .5);
-pieza("gnv", tubo([[0, .6, .54], [.4, .5, .55], [1.2, .32, .45], [2.6, .3, .35], [3.2, .5, .3]], .008, 90), "acero", gv);
-const tq = grupo(auto, -.78, 0, 0); separa(tq, 0, .35, 0);
-pieza("gnv", RB(.56, .15, .8, .04), "negro", tq, 0, .3, 0);
+/* ================= TANQUE DE GASOLINA (sistema de combustible) ================= */
+const tq = grupo(auto, -.78, 0, 0); separa(tq, 0, .35, 0); ancla("combustible", tq, 0, .3, 0);
+pieza("combustible", RB(.56, .15, .8, .04), "negro", tq, 0, .3, 0);
+/* tubo de llenado del tanque */
+pieza("combustible", tubo([[-.5, .35, .35], [-.7, .55, .35], [-.85, .75, .3]], .025, 24), "negro", tq);
 
 /* ================= INTERIOR (no seleccionable) ================= */
 const it = grupo(auto); separa(it, 0, .85, 0);
@@ -1329,10 +1328,9 @@ pieza("interior", RB(.28, .2, 1.5, .05), "negro", it, .68, .86, 0);
 /* ================= interacción ================= */
 const SEL = ORDEN.filter(id => P[id]);
 const clicables = SEL.flatMap(id => P[id].meshes);
-const AMARILLO = new THREE.Color(0xF2B705), ROJO = new THREE.Color(0xE0442C);
-const VISTAS = {   // desde dónde mira la cámara a cada pieza
-  motor:[[1, .85, .75], 4.4], radiador:[[1.2, .55, .45], 4.2], bateria:[[.9, .9, -.9], 4], caja:[[.45, .7, 1], 4.2],
-  frenos:[[.4, .3, 1], 3.4], suspension:[[-.35, .45, 1], 3.8], llantas:[[-.3, .3, 1], 3.8], escape:[[-.7, .45, 1], 4.8], gnv:[[-1, .8, .7], 4.4],
+const AMARILLO = new THREE.Color(0xD4AF37), ROJO = new THREE.Color(0xC9352B);
+const VISTAS = {   // desde dónde mira la cámara a cada pieza (solo gasolina)
+  motor:[[1, .85, .75], 4.4], combustible:[[-.78, .5, .8], 4.2], radiador:[[1.2, .55, .45], 4.2], escape:[[-.7, .45, 1], 4.8], bateria:[[.9, .9, -.9], 4],
 };
 
 /* puntos sobre el auto */
