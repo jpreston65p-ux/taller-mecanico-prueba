@@ -154,7 +154,7 @@ window.ui = {
 const cargar3d = new IntersectionObserver(([en]) => {
   if (!en.isIntersecting) return;
   cargar3d.disconnect();
-  import("./auto3d.js").catch(() => { const l = $("loader"); if (l) l.textContent = "No se pudo cargar el auto en 3D. Igual puedes elegir una falla y ver qué puede ser."; });
+  import("./auto3d.js?v=3").catch(() => { const l = $("loader"); if (l) l.textContent = "No se pudo cargar el auto en 3D. Igual puedes elegir una falla y ver qué puede ser."; });
 }, { rootMargin:"500px" });
 cargar3d.observe($("stage"));
 

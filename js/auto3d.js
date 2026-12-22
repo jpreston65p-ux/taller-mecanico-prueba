@@ -19,7 +19,7 @@ try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:"high
 catch (e) { fallo("Este navegador no puede mostrar gráficos 3D. El resto de la página funciona normal."); throw e; }
 
 const { PARTES, ORDEN } = window.TALLER;
-const FONDO = 0x0C2747;
+const FONDO = 0x000000;
 renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
@@ -47,7 +47,7 @@ controls.target.copy(VISTA0.tgt);
 renderer.domElement.style.touchAction = "pan-y";   // en celular se puede seguir bajando por la página
 
 /* luces */
-scene.add(new THREE.HemisphereLight(0xd5e7ea, 0x12263f, .7));
+scene.add(new THREE.HemisphereLight(0xd5e7ea, 0x101010, .7));
 const key = new THREE.DirectionalLight(0xffffff, 2.1); key.position.set(4, 7, 5); scene.add(key);
 const rim = new THREE.DirectionalLight(0x8fd3e0, 2.4); rim.position.set(-6, 3, -5); scene.add(rim);
 const calida = new THREE.DirectionalLight(0xffd27a, .9); calida.position.set(-3, 2, 6); scene.add(calida);
@@ -56,12 +56,12 @@ const calida = new THREE.DirectionalLight(0xffd27a, .9); calida.position.set(-3,
 function lienzo(w, h, dibujar){ const c = document.createElement("canvas"); c.width = w; c.height = h; dibujar(c.getContext("2d"), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
 const texSombra = lienzo(256, 256, (g,w,h) => { const r = g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2); r.addColorStop(0,"rgba(0,0,0,.75)"); r.addColorStop(.55,"rgba(0,0,0,.35)"); r.addColorStop(1,"rgba(0,0,0,0)"); g.fillStyle = r; g.fillRect(0,0,w,h); });
 const texAletas = lienzo(256, 256, (g,w,h) => { g.fillStyle = "#9aa3a6"; g.fillRect(0,0,w,h); g.fillStyle = "#3d4548"; for (let y=0;y<h;y+=4) g.fillRect(0,y,w,1.6); g.fillStyle = "#c3cacc"; for (let x=0;x<w;x+=24) g.fillRect(x,0,3,h); });
-const texPiso = lienzo(512, 512, (g,w,h) => { const r = g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2); r.addColorStop(0,"#2a5080"); r.addColorStop(.6,"#183a63"); r.addColorStop(1,"#0c2747"); g.fillStyle = r; g.fillRect(0,0,w,h); });
+const texPiso = lienzo(512, 512, (g,w,h) => { const r = g.createRadialGradient(w/2,h/2,0,w/2,h/2,w/2); r.addColorStop(0,"#24262a"); r.addColorStop(.6,"#0e0f11"); r.addColorStop(1,"#000000"); g.fillStyle = r; g.fillRect(0,0,w,h); });
 
 /* piso de taller: degradado, cuadrícula y marcas amarillas de la bahía */
 const piso = new THREE.Mesh(new THREE.CircleGeometry(11, 64), new THREE.MeshStandardMaterial({ map:texPiso, roughness:.9, metalness:0 }));
 piso.rotation.x = -Math.PI/2; scene.add(piso);
-const grid = new THREE.GridHelper(22, 44, 0x4a76a8, 0x274d7a); grid.position.y = .002; grid.material.transparent = true; grid.material.opacity = .5; scene.add(grid);
+const grid = new THREE.GridHelper(22, 44, 0x3d4046, 0x1c1e21); grid.position.y = .002; grid.material.transparent = true; grid.material.opacity = .5; scene.add(grid);
 const sombra = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 2.9), new THREE.MeshBasicMaterial({ map:texSombra, transparent:true, depthWrite:false }));
 sombra.rotation.x = -Math.PI/2; sombra.position.y = .004; scene.add(sombra);
 const matBahia = new THREE.MeshBasicMaterial({ color:0xFFC524, transparent:true, opacity:.85 });
